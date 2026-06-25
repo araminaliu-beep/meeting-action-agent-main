@@ -1,0 +1,24 @@
+Sarah: Okay, um, so we’re, uh, looking at the onboarding flow again. I think we, like, definitely need to cut one step.
+Alex: Yeah, I mean, the analytics show a huge drop off on the first screen, but, um, the thing is, we also have the video demo to finish.
+Priya: Wait, did we decide if the onboarding needs to be one step or two? I’m still not sure.
+Sarah: I said one, let’s make it one. It’s simpler. The launch is, like, late July, right?
+Alex: It’s not final. We should confirm the date with Jenna by Friday. I can send that note.
+Dev: Speaking of the event store, are we doing Postgres, MongoDB, or the new KV thing? Uh, I think Postgres is safer.
+Priya: I’m leaning Postgres too, because the analytics team can query it faster.
+Sarah: Okay, Postgres it is. Dev, can you get a quote on the managed instance by Monday?
+Dev: Yeah, I’ll do that. Also, the vendor pricing review is, uh, still pending.
+Morgan: Sorry, I missed the earlier part. Are we also shipping the customer demo slides this week?
+Alex: Yes, slides should be ready by Thursday, and I’ll review them on Friday morning.
+Sarah: We also need to decide who owns the follow-up email. It can’t just be vague.
+Priya: I can draft the email if Alex approves the content. We should include the new rollout date and next steps.
+Sarah: Great. If we can’t lock down the exact launch date, use “tentative late July” and note that it may shift.
+Alex: There’s a bug in the analytics dashboard that might affect the demo, but not the onboarding itself.
+Dev: Uh, the dev team can patch that before the demo, I think. I’ll schedule a quick sync.
+Priya: One more thing — the onboarding survey copy needs to be updated. I’ll send the new copy today.
+Morgan: And the decision on the training webinar is still open. Do we need one?
+Sarah: Let’s not decide today. Mark that as unresolved, and we’ll revisit after the demo.
+Alex: Good call.
+Priya: Cool.
+Sarah: Okay, action items: Alex review slides Thursday, Dev quote Postgres by Monday, Priya send copy today, and we confirm launch date with Jenna by Friday.
+Alex: Right. Also, note that owners are explicit, and deadlines are mostly known except the webinar decision.
+Priya: Unassigned on the webinar decision for now.
